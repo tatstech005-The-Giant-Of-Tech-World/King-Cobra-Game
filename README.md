@@ -3,6 +3,25 @@
 
 A Python-based 2D snake evolution and survival game built with **Pygame**. Start as a King Cobra, evolve into a powerful Anaconda and Titanoboa, and ultimately become the ultimate hunter through an intense survival challenge.
 
+
+## 🎮 Download for Windows
+
+Ready to play? Download the latest Windows release!&#x20;
+
+[⬇️ Download King Cobra for Windows](https://github.com/tatstech005-The-Giant-Of-Tech-World/King-Cobra-Game/releases/latest)
+
+**Installation:**
+
+1. Download `KingCobra-Windows.zip`.
+2. Extract the ZIP file.
+3. Open `KingCobra.exe`.
+4. Start your hunting adventure!
+
+**Requirements:** Windows PC. No Python installation required.
+
+
+
+
 ## 🎮 Game Overview
 
 King Cobra is an evolution-based arcade survival game where the player controls a snake that grows stronger through different evolutionary stages.
